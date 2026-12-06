@@ -16,8 +16,8 @@
 
 Proje kapsamında hazırlanan **"Yapay Zeka Destekli Yazılım Test Mühendisliği"** sunumu bu depoda yer almaktadır:
 
-- [`sunum/Yazilim_Test_Muhendisligi_Sunum.pptx`](sunum/Yazilim_Test_Muhendisligi_Sunum.pptx) *(15 slayt + her slayt için konuşmacı notları)*
-- [`sunum/Yazilim_Test_Muhendisligi_Sunum.pdf`](sunum/Yazilim_Test_Muhendisligi_Sunum.pdf) *(Tarayıcıda doğrudan görüntüleme için PDF)*
+- [`sunum/Yazilim_Test_Muhendisligi_Sunum.pptx`](sunum/Yazilim_Test_Muhendisligi_Sunum.pptx) *(PowerPoint sunumu — 15 slayt)*
+- [`sunum/Yazilim_Test_Muhendisligi_Sunum.pdf`](sunum/Yazilim_Test_Muhendisligi_Sunum.pdf) *(PDF formatı)*
 
 ---
 
@@ -39,10 +39,9 @@ Proje kapsamında hazırlanan **"Yapay Zeka Destekli Yazılım Test Mühendisli�
 
 ```text
 rest-assured-api-test/
-├── .github/workflows/
-│   └── api-tests.yml                  # GitHub Actions CI (push, PR, her gece 03:00, elle tetikleme)
 ├── sunum/
-│   └── Yazilim_Test_Muhendisligi_Sunum.pptx
+│   ├── Yazilim_Test_Muhendisligi_Sunum.pptx
+│   └── Yazilim_Test_Muhendisligi_Sunum.pdf
 ├── pom.xml                            # Bağımlılıklar ve Surefire yapılandırması
 ├── mvnw / mvnw.cmd                    # Maven Wrapper (Maven kurulu olmasa da çalışır)
 └── src/test/
