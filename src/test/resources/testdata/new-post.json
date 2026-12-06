@@ -1,0 +1,5 @@
+{
+  "userId": 5,
+  "title": "Yapay Zeka Destekli Yazilim Testi",
+  "body": "Bu istek govdesi harici bir JSON dosyasindan okunarak Rest Assured ile gonderildi."
+}
