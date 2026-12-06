@@ -1,6 +1,6 @@
 ﻿# Rest Assured API Regresyon Testleri
 
-**Ders:** Yazılım Test Mühendisliği — Proje Ödevi  
+**Ders:** Sektörde Yazılım Test Mühendisliği — Proje Ödevi  
 **Öğrenci:** Elifenur Tosun — 24104008  
 **Test Edilen Servis:** [JSONPlaceholder](https://jsonplaceholder.typicode.com) *(ücretsiz, online örnek REST API)*
 
