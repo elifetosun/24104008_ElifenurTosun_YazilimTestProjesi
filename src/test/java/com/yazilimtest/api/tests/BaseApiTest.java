@@ -35,5 +35,27 @@ public abstract class BaseApiTest {
         // Bir test basarisiz olursa istek ve cevabin tamami otomatik loglanir
         // -> hata ayiklama (debug) kolaylasir.
         RestAssured.enableLoggingOfRequestAndResponseIfValidationFails();
+
+        warmUpOnce();
+    }
+
+    private static boolean warmedUp = false;
+
+    /**
+     * Isinma (warm-up) istegi: JVM'deki ilk HTTP istegi DNS cozumleme, TLS el sikisma ve
+     * sinif yukleme nedeniyle normalden yavas olur. Bu ilk istek sure olcumune dahil
+     * edilmez; boylece "x sure altinda cevap" kontrolu sadece servisin gercek cevap
+     * suresini olcer ve testler kararsiz (flaky) olmaz.
+     */
+    private static synchronized void warmUpOnce() {
+        if (warmedUp) {
+            return;
+        }
+        warmedUp = true;
+        try {
+            RestAssured.given().spec(requestSpec).when().get("/users/1");
+        } catch (Exception ignored) {
+            // Isinma istegi basarisiz olsa bile asil testler kendi sonucunu raporlar.
+        }
     }
 }
